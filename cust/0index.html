@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>MR.CHARLY BROWN</title>
+
+<!-- Favicon Implementation -->
+<link rel="icon" type="image/webp" href="https://res.cloudinary.com/djzg1ulup/image/upload/v1791131030/CB_fav_rodnmb.webp">
+<link rel="shortcut icon" type="image/webp" href="https://res.cloudinary.com/djzg1ulup/image/upload/v1791131030/CB_fav_rodnmb.webp">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;600;700;800&family=Hanken+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000000;--raise:#080808;--gold:#c5a059;--ink:#ece6d8;--mut:#8f8b80;--body:#b5b0a4;--line:rgba(236,230,216,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 'Hanken Grotesk',sans-serif;-webkit-text-size-adjust:100%}
+a{color:var(--gold);text-decoration:none}a:hover{color:#e3c98f}
+h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+.eyebrow{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:24px}
+.btn,.ghost{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 32px;border-radius:999px;font:600 15px 'Hanken Grotesk',sans-serif;cursor:pointer}
+.btn{background:var(--gold);color:#07080a;border:0}.btn:hover{background:#dcbf84;color:#07080a}
+.ghost{background:transparent;border:1px solid rgba(236,230,216,.28);color:var(--ink)}.ghost:hover{border-color:var(--gold);color:var(--gold)}
+.tile{background:var(--raise);border:1px solid rgba(236,230,216,.1);border-radius:20px}.tile:hover{border-color:rgba(197,160,89,.5)}
+.pill{display:inline-block;padding:8px 16px;border-radius:999px;border:1px solid rgba(197,160,89,.35);font-size:14px;color:#d3cec2}
+.fld{width:100%;min-height:44px;padding:10px 14px;background:var(--bg);border:1px solid rgba(236,230,216,.16);border-radius:8px;color:var(--ink);font:400 14px 'Hanken Grotesk',sans-serif;-webkit-appearance:none}
+.fld:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 2px rgba(197,160,89,.2)}
+.idx{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid var(--line);color:var(--ink);font:500 19px 'Bricolage Grotesque',sans-serif}.idx:hover{color:var(--gold)}
+.grid{display:grid;gap:20px}
+.big{font:700 clamp(32px,5vw,64px)/1.03 'Bricolage Grotesque',sans-serif;letter-spacing:-.03em}
+.sm{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut)}
+label{display:block;font-size:13px;font-weight:500;color:#c9c4b8;margin-bottom:6px}
+.err{color:#e8a68f;font-size:14px;line-height:1.6}
+.hidden{display:none!important}
+
+/* Radio Dot Custom Styling */
+.radio-group{display:inline-flex;align-items:center;gap:16px;margin-left:12px}
+.radio-label{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--ink);cursor:pointer;margin:0}
+.radio-label input[type="radio"]{accent-color:var(--gold);width:14px;height:14px;cursor:pointer;margin:0}
+
+/* Header & Logo styling */
+.brand-header{display:flex;align-items:center}
+.brand-logo-header{height:84px;width:auto;object-fit:contain;display:block}
+.brand-logo-footer{height:53px;width:auto;object-fit:contain;display:block;margin-bottom:20px}
+
+/* Discrete Ghost Button Variant for Footer Form */
+.btn-discrete{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 24px;border-radius:8px;background:transparent;border:1px solid rgba(236,230,216,.2);color:var(--ink);font:500 13px 'Hanken Grotesk',sans-serif;cursor:pointer;transition:all .2s ease}
+.btn-discrete:hover{border-color:var(--gold);color:var(--gold);background:rgba(197,160,89,.05)}
+
+/* Modal Overlay Styling */
+.modal-overlay{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(7,8,10,.85);backdrop-filter:blur(8px);z-index:999;display:flex;align-items:center;justify-content:center;padding:20px}
+.modal-card{background:var(--raise);border:1px solid rgba(236,230,216,.15);border-radius:20px;max-width:700px;width:100%;max-height:85vh;overflow-y:auto;padding:40px;position:relative}
+.modal-close{position:absolute;top:20px;right:24px;background:none;border:none;color:var(--ink);font-size:24px;cursor:pointer}
+
+/* Responsive Mobile Adjustments */
+@media (max-width:768px){
+.wrap{padding:0 20px}
+header{padding:20px 0!important}
+.brand-logo-header{height:34px}
+section{padding:48px 0!important}
+.tile{padding:28px 20px!important}
+.btn,.ghost{width:100%;min-height:52px;padding:0 20px}
+.eyebrow{margin-bottom:16px}
+.big{font-size:32px!important}
+.hero-p{font-size:18px!important;margin-bottom:28px!important}
+footer{padding:40px 20px 60px!important}
+}
+</style>
+</head>
+<body>
+
+<div class="public">
+<div style="background:var(--raise);border-bottom:1px solid rgba(236,230,216,.08);padding:12px 20px;display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:center" class="sm"><span>EXECUTIVE FOCUS</span><span style="color:#c9c4b8">Corporate Architecture</span><span style="color:#c9c4b8">Operational Strategy</span><span style="color:#c9c4b8">Founder Alignment</span></div>
+</div>
+
+<div class="wrap">
+<header style="padding:28px 0;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center">
+<div class="brand-header">
+  <img class="brand-logo-header" src="https://res.cloudinary.com/djzg1ulup/image/upload/v1791203406/CB_LOGO_fkcswa.webp" alt="CB Logo">
+</div>
+<a class="btn" href="#engage">Associate access&nbsp;</a>
+</header>
+
+
+<!-- ============ PUBLIC LANDING ============ -->
+<div class="public">
+<section style="padding:88px 0 112px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:48px 80px;align-items:end">
+<div>
+<span class="pill" style="margin-bottom:28px;color:var(--gold)">For next-generation principals</span>
+<h1 style="font:700 clamp(40px,7vw,100px)/.98 'Bricolage Grotesque',sans-serif;letter-spacing:-.035em">Architecting Strategy, <span style="color:var(--gold)">Corporate Legacy</span> &amp; Executive Mastery.</h1>
+</div>
+<div>
+<p class="hero-p" style="font-size:21px;line-height:1.6;color:#c9c4b8;margin:0 0 40px;max-width:480px;font-style:italic">Build the structure. Expand your reach. Become the principal who can command both. Strategic advisory and peer networking for operators who move fast and plan in generations.</p>
+<div style="margin-top:28px" class="sm">New associates by introduction only</div>
+<div style="margin-top:48px;border-top:1px solid var(--line)">
+<a class="idx" href="#pillars"><span>Corporate Ecosystem &amp; Strategy</span><span style="color:var(--gold)">01</span></a>
+<a class="idx" href="#pillars"><span>Strategic Business Growth</span><span style="color:var(--gold)">02</span></a>
+<a class="idx" href="#pillars"><span>Personal Mastery &amp; Vision</span><span style="color:var(--gold)">03</span></a>
+</div>
+</div>
+</section>
+
+<section class="grid" style="padding:80px 0;border-top:1px solid rgba(236,230,216,.1);grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px 56px">
+<div style="font:700 clamp(28px,4vw,52px)/1.05 'Bricolage Grotesque',sans-serif;letter-spacing:-.03em">Optimize your structure.</div>
+<div style="font:700 clamp(28px,4vw,52px)/1.05 'Bricolage Grotesque',sans-serif;letter-spacing:-.03em">Scale your expansion.</div>
+<div style="font:700 clamp(28px,4vw,52px)/1.05 'Bricolage Grotesque',sans-serif;letter-spacing:-.03em;color:var(--gold)">Master your leadership.</div>
+</section>
+
+<section id="pillars" style="padding:96px 0 0">
+<div class="eyebrow">Three pillars</div>
+<h2 class="big" style="margin-bottom:48px;max-width:760px">One framework. Three strategic levers.</h2>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
+<div class="tile" style="padding:36px">
+  <div style="font:700 15px 'Bricolage Grotesque',sans-serif;color:var(--gold);margin-bottom:36px">01</div>
+  <h3 style="font-size:30px;line-height:1.1;letter-spacing:-.025em;margin-bottom:16px">Corporate Ecosystem &amp; Operational Strategy</h3>
+  <p style="color:var(--body);margin:0 0 28px">Helping founders evaluate global markets, identify expansion choke-points, and organize their operational footprint. We provide high-level strategic blueprints.</p>
+  <div style="display:flex;flex-wrap:wrap;gap:10px">
+    <span class="pill">Operational Blueprinting</span>
+    <span class="pill">Global Market Mapping</span>
+    <span class="pill">Structural Efficiency</span>
+  </div>
+</div>
+<div class="tile" style="padding:36px">
+  <div style="font:700 15px 'Bricolage Grotesque',sans-serif;color:var(--gold);margin-bottom:36px">02</div>
+  <h3 style="font-size:30px;line-height:1.1;letter-spacing:-.025em;margin-bottom:16px">Strategic Business Growth</h3>
+  <p style="color:var(--body);margin:0 0 28px">Scale your enterprise without sacrificing operational clarity across expanding operational regions.</p>
+  <div style="display:flex;flex-wrap:wrap;gap:10px">
+    <span class="pill">Operational Scaling</span>
+    <span class="pill">Global Leadership</span>
+    <span class="pill">Market Navigation</span>
+  </div>
+</div>
+<div class="tile" style="padding:36px">
+  <div style="font:700 15px 'Bricolage Grotesque',sans-serif;color:var(--gold);margin-bottom:36px">03</div>
+  <h3 style="font-size:30px;line-height:1.1;letter-spacing:-.025em;margin-bottom:16px">Personal Mastery &amp; Vision</h3>
+  <p style="color:var(--body);margin:0 0 28px">The organization is only as strong as the leader running it. High-performance mindset and executive calibration.</p>
+  <div style="display:flex;flex-wrap:wrap;gap:10px">
+    <span class="pill">Executive Performance</span>
+    <span class="pill">Founder Alignment</span>
+    <span class="pill">Private Peer Network</span>
+  </div>
+</div>
+</div>
+</section>
+
+<section style="padding:96px 0 0">
+<div style="border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:48px 0;display:flex;flex-wrap:wrap;gap:24px 60px;align-items:flex-start">
+<div class="eyebrow" style="flex:1 1 200px;padding-top:6px;margin:0">Who we work with</div>
+<p style="flex:3 1 320px;margin:0;font:600 clamp(22px,2.8vw,38px)/1.28 'Bricolage Grotesque',sans-serif;letter-spacing:-.02em">By introduction only. Seven- and eight-figure founders, cross-border operators, and next-generation principals introduced exclusively by a private member.</p>
+</div>
+</section>
+
+<section id="engage" style="padding:96px 0 80px">
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:48px;align-items:start">
+<div>
+<div class="eyebrow">Referral-only access</div>
+<h2 style="font-size:clamp(36px,5.4vw,72px);line-height:1;letter-spacing:-.035em;margin-bottom:28px">Not open to the public. <span style="color:var(--gold)">By introduction.</span></h2>
+<p style="font-size:18px;color:#c9c4b8;margin:0 0 32px;max-width:480px">Access is limited and every associate is evaluated. This portal is shared only with introduced candidates.</p>
+<div style="border-top:1px solid var(--line);margin:0 0 32px;max-width:520px">
+<div style="display:flex;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)"><span style="font:700 15px 'Bricolage Grotesque';color:var(--gold);min-width:28px;padding-top:4px">01</span><div><div style="font:600 18px 'Bricolage Grotesque';margin-bottom:4px">Introduction</div><div style="font-size:15px;color:var(--body)">A current member introduces you. You make initial contact.</div></div></div>
+<div style="display:flex;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)"><span style="font:700 15px 'Bricolage Grotesque';color:var(--gold);min-width:28px;padding-top:4px">02</span><div><div style="font:600 18px 'Bricolage Grotesque';margin-bottom:4px">Questionnaire</div><div style="font-size:15px;color:var(--body)">We reply with a brief questionnaire and your personal access token.</div></div></div>
+<div style="display:flex;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)"><span style="font:700 15px 'Bricolage Grotesque';color:var(--gold);min-width:28px;padding-top:4px">03</span><div><div style="font:600 18px 'Bricolage Grotesque';margin-bottom:4px">Evaluation</div><div style="font-size:15px;color:var(--body)">Each candidate profile is reviewed individually. Your token unlocks member resources.</div></div></div>
+</div>
+<div style="padding:20px 24px;border:1px solid rgba(197,160,89,.3);border-radius:16px;font-size:14px;color:var(--body);max-width:520px"><span style="color:var(--gold);font-weight:600">Please allow time.</span> Inquiries are reviewed periodically and considered feedback takes patience.</div>
+</div>
+<div class="tile" style="padding:40px 32px">
+<div class="eyebrow" style="margin-bottom:16px">Associate access</div>
+<h3 style="font-size:28px;line-height:1.1;letter-spacing:-.025em;margin-bottom:28px">Enter your token</h3>
+<form id="login" novalidate>
+<div style="margin-bottom:24px"><label for="code-input">Access token</label><input class="fld" id="code-input" type="password" placeholder="••••••••" autocomplete="off" spellcheck="false"></div>
+<p id="error-message" class="err hidden" role="alert" style="margin:-8px 0 20px"></p>
+<button class="btn" id="enter-btn" type="submit" style="width:100%">Enter</button>
+</form>
+<p style="margin:20px 0 0;font-size:13px;color:var(--mut)">Issued with your associate link. No token yet? Introductions are made via current network members. Access does not constitute a client engagement.</p>
+<div class="sm" style="margin-top:24px;padding-top:20px;border-top:1px solid rgba(236,230,216,.1)">Strict NDA · Peer to peer · Non-commercial network</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+
+<footer style="border-top:1px solid rgba(236,230,216,.1);padding:48px 32px 64px">
+<div style="max-width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:40px 60px;align-items:start">
+
+<!-- Left Column: Compact Contact Form -->
+<div>
+  <div style="display:flex;align-items:center;margin-bottom:16px">
+    <span style="font-size:13px;font-weight:500;color:var(--ink)">Title*</span>
+    <div class="radio-group">
+      <label class="radio-label"><input type="radio" name="title" value="Ms." required checked> Ms.</label>
+      <label class="radio-label"><input type="radio" name="title" value="Mr."> Mr.</label>
+      <label class="radio-label"><input type="radio" name="title" value="Dr."> Dr.</label>
+    </div>
+  </div>
+  
+  <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" style="display:flex;flex-direction:column;gap:12px">
+    <!-- Web3Forms Access Key Header -->
+    <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+    <input type="hidden" name="subject" value="New Associate Inquiry - Mr. Charly Brown">
+    <input type="hidden" name="from_name" value="Footer Inquiry Form">
+    <input type="checkbox" name="botcheck" class="hidden" style="display:none">
+
+    <!-- First Name & Last Name -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+      <div>
+        <label for="first-name">First name*</label>
+        <input class="fld" id="first-name" name="first_name" type="text" placeholder="First name" required>
+      </div>
+      <div>
+        <label for="last-name">Last name*</label>
+        <input class="fld" id="last-name" name="last_name" type="text" placeholder="Last name" required>
+      </div>
+    </div>
+
+    <!-- Phone & Email -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+      <div>
+        <label for="phone">Telephone</label>
+        <input class="fld" id="phone" name="phone" type="tel" placeholder="+44 201-555-0123">
+      </div>
+      <div>
+        <label for="email">E-mail address*</label>
+        <input class="fld" id="email" name="email" type="email" placeholder="E-mail address" required>
+      </div>
+    </div>
+
+    <!-- Nationality & Residence -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+      <div>
+        <label for="nationality">Nationality*</label>
+        <select class="fld" id="nationality" name="nationality" required style="cursor:pointer">
+          <option value="" disabled selected>Select</option>
+          <option value="United States">United States</option>
+          <option value="United Kingdom">United Kingdom</option>
+          <option value="Switzerland">Switzerland</option>
+          <option value="United Arab Emirates">United Arab Emirates</option>
+          <option value="Germany">Germany</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+      <div>
+        <label for="residence">Residence*</label>
+        <select class="fld" id="residence" name="country_residence" required style="cursor:pointer">
+          <option value="" disabled selected>Select</option>
+          <option value="United States">United States</option>
+          <option value="United Kingdom">United Kingdom</option>
+          <option value="Switzerland">Switzerland</option>
+          <option value="United Arab Emirates">United Arab Emirates</option>
+          <option value="Germany">Germany</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Message Field (Max 500 chars) -->
+    <div>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+        <label for="message" style="margin:0">I have a specific question</label>
+        <span id="char-count" style="font-size:11px;color:var(--mut)">0 / 500</span>
+      </div>
+      <textarea class="fld" id="message" name="message" maxlength="500" rows="3" placeholder="Write your message or question here..." style="resize:none;min-height:72px;padding:10px 14px"></textarea>
+    </div>
+
+    <!-- Consent & Submit Button -->
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:4px">
+      <div style="display:flex;align-items:flex-start;gap:8px">
+        <input type="checkbox" id="consent" name="consent" style="margin-top:3px;accent-color:var(--gold);width:14px;height:14px;cursor:pointer">
+        <label for="consent" style="font-size:11px;line-height:1.4;color:var(--mut);margin:0">
+          Keep me updated via email. <a href="javascript:void(0)" onclick="openModal('privacy-modal')">Privacy Policy</a>
+        </label>
+      </div>
+      <button type="submit" class="btn-discrete" id="contact-btn">Transmit</button>
+    </div>
+    
+    <p id="contact-status" class="sm hidden" style="text-align:right;margin-top:4px;font-size:11px"></p>
+  </form>
+</div>
+
+<!-- Right Column: Logo & Mandatory Non-Reliance Disclaimer -->
+<div style="font-size:12px;line-height:1.85;color:var(--mut)">
+<img class="brand-logo-footer" src="https://res.cloudinary.com/djzg1ulup/image/upload/v1791203406/CB_LOGO_fkcswa.webp" alt="CB Logo">
+<p style="margin:0 0 14px"><strong>Disclaimer:</strong> We are a private peer network for close corporate associates. We do not provide regulated financial, legal, or tax services. Members are advised to consult independent, licensed fiduciaries in each relevant jurisdiction before executing structural changes</p>
+<p style="margin:0">Private Peer Network © MMXXVI &nbsp;·&nbsp; <a href="javascript:void(0)" onclick="openModal('privacy-modal')">Privacy</a> &nbsp;·&nbsp; <a href="javascript:void(0)" onclick="openModal('terms-modal')">Terms</a></p>
+</div>
+
+</div>
+</footer>
+
+<!-- ============ PRIVACY MODAL ============ -->
+<div id="privacy-modal" class="modal-overlay hidden">
+  <div class="modal-card">
+    <button class="modal-close" onclick="closeModal('privacy-modal')">&times;</button>
+    <div class="eyebrow">Data Governance</div>
+    <h2 style="font-size:28px;margin-bottom:20px;color:var(--gold)">Privacy Policy</h2>
+    <div style="font-size:14px;color:var(--body);line-height:1.7">
+      <p>Mr. Charly Brown .Private Affairs operates strictly under a zero-telemetry policy for public web visitors. We do not place tracking cookies, run cross-site scripts, or collect analytics on unauthenticated browsing activity.</p>
+      <h3 style="color:var(--ink);font-size:16px;margin:20px 0 8px">1. Introduced Candidate Data</h3>
+      <p>Tokens provided to introduced associates serve exclusively to authenticate single-session access to private repository resources. Access logging is maintained purely for internal security and access control.</p>
+      <h3 style="color:var(--ink);font-size:16px;margin:20px 0 8px">2. Confidentiality & Storage</h3>
+      <p>All correspondence and candidate submissions remain strictly confidential under non-disclosure protocols. Information is never shared, sold, or transferred to third parties.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ============ TERMS MODAL ============ -->
+<div id="terms-modal" class="modal-overlay hidden">
+  <div class="modal-card">
+    <button class="modal-close" onclick="closeModal('terms-modal')">&times;</button>
+    <div class="eyebrow">Private Network</div>
+    <h2 style="font-size:28px;margin-bottom:20px;color:var(--gold)">Terms of Engagement</h2>
+    <div style="font-size:14px;color:var(--body);line-height:1.7">
+      <p>By accessing this repository or utilizing an associate access token, you acknowledge and agree to the following terms:</p>
+      <h3 style="color:var(--ink);font-size:16px;margin:20px 0 8px">1. Non-Commercial & Informational Purpose</h3>
+      <p>This private platform is exclusively an informational repository and peer network for close associates exploring macro-economic concepts, corporate operational frameworks, and founder alignment strategies. The platform operator is not a licensed financial advisor, attorney, tax practitioner, or fiduciary.</p>
+      <h3 style="color:var(--ink);font-size:16px;margin:20px 0 8px">2. Requirement for Independent Counsel</h3>
+      <p>No information hosted on this portal constitutes regulated legal, financial, tax, or investment advice. Associates must engage independent, licensed, and qualified professional advisers in their respective jurisdictions prior to taking any corporate or financial actions.</p>
+      <h3 style="color:var(--ink);font-size:16px;margin:20px 0 8px">3. Token Access & Revocation</h3>
+      <p>Access tokens are strictly non-transferable and issued solely to verified network associates. We reserve the right to revoke repository access at any time at our sole discretion.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+const AUTH_URL = '/login/auth';
+
+async function checkCode() {
+    const input = document.getElementById('code-input');
+    const err = document.getElementById('error-message');
+    const btn = document.getElementById('enter-btn');
+    const code = (input?.value || '').trim();
+
+    if (!code) return;
+
+    btn.textContent = 'Verifying…';
+    btn.disabled = true;
+    err.classList.add('hidden');
+
+    try {
+        const response = await fetch(AUTH_URL, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ code })
+        });
+
+        const data = await response.json();
+
+        if (response.ok && data.redirectUrl) {
+            window.location.href = data.redirectUrl;
+        } else {
+            err.textContent = data.error || 'Invalid access token';
+            err.classList.remove('hidden');
+            input.value = '';
+        }
+    } catch (e) {
+        err.textContent = 'Connection error — try again';
+        err.classList.remove('hidden');
+    } finally {
+        btn.textContent = 'Enter';
+        btn.disabled = false;
+    }
+}
+
+function openModal(id) {
+  document.getElementById(id).classList.remove('hidden');
+}
+
+function closeModal(id) {
+  document.getElementById(id).classList.add('hidden');
+}
+
+document.getElementById('login').addEventListener('submit', (e) => { e.preventDefault(); checkCode(); });
+
+/* Live Character Counter for Textarea */
+const msgArea = document.getElementById('message');
+const charCount = document.getElementById('char-count');
+msgArea?.addEventListener('input', function() {
+  const len = this.value.length;
+  charCount.textContent = `${len} / 500`;
+});
+
+/* Discrete Contact Form AJAX Handler */
+document.getElementById('contact-form')?.addEventListener('submit', async function(e) {
+  e.preventDefault();
+  const form = e.target;
+  const btn = document.getElementById('contact-btn');
+  const status = document.getElementById('contact-status');
+
+  btn.disabled = true;
+  btn.textContent = 'Sending...';
+  status.classList.add('hidden');
+
+  try {
+    const formData = new FormData(form);
+    const response = await fetch(form.action, {
+      method: 'POST',
+      body: formData,
+      headers: { 'Accept': 'application/json' }
+    });
+
+    if (response.ok) {
+      status.style.color = 'var(--gold)';
+      status.textContent = 'Inquiry transmitted successfully.';
+      status.classList.remove('hidden');
+      form.reset();
+      if (charCount) charCount.textContent = '0 / 500';
+    } else {
+      throw new Error('Submission failed');
+    }
+  } catch (err) {
+    status.style.color = '#e8a68f';
+    status.textContent = 'Error sending message.';
+    status.classList.remove('hidden');
+  } finally {
+    btn.disabled = false;
+    btn.textContent = 'Transmit';
+  }
+});
+</script>
+</body>
+</html>
